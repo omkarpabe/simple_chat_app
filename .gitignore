@@ -1,0 +1,9 @@
+node_modules/
+websocket/node_modules/
+backend/database.sqlite
+backend/*.sql
+*.log
+.DS_Store
+.idea/
+.vscode/
+.env
